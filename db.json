@@ -21,5 +21,25 @@
     "odpc": "4",
     "poprawna": 2
   }
-]
+],
+  "mysli":[
+    {
+    "tresc": "Skupić się na dokończeniu najważniejszych zadań przed końcem dnia.",
+    "waznosc": 3,
+    "link": ""
+  },
+  {
+    "tresc": "Przygotować plan działań na kolejny tydzień.",
+    "waznosc": 2,
+    "link": ""
+  },
+  {
+    "tresc": "Zrobić krótką przerwę na regenerację i uporządkowanie myśli.",
+    "waznosc": 1,
+    "link": ""
+  }
+  ]
 }
+
+  
+
